@@ -28,7 +28,7 @@
 
     if (!list.length) {
       mount.innerHTML = `
-        <div class="luxury-card" style="padding:48px; text-align:center;">
+        <div class="luxury-card empty-state-card">
           <span class="eyebrow">No Passes Here</span>
           <h3 class="section-title" style="margin:8px 0 8px;">No ${activeTab === 'All' ? '' : activeTab} Tickets Yet</h3>
           <p style="color:var(--text-secondary); margin-bottom:20px;">

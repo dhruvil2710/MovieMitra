@@ -415,6 +415,7 @@ textarea:focus-visible {
   justify-content: center;
   gap: 6px;
   min-height: var(--btn-h-sm);
+  max-width: 170px;
   padding: 7px 12px;
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
@@ -424,7 +425,13 @@ textarea:focus-visible {
   letter-spacing: 0.04em;
   cursor: pointer;
   white-space: nowrap;
+  overflow: hidden;
   transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+#mm-header-city-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .mm-city-pill:hover {
@@ -1060,6 +1067,56 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   gap: 7px;
 }
 
+.city-card-head,
+.theater-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.city-card-head > :first-child,
+.theater-card-head > :first-child {
+  min-width: 0;
+  flex: 1 1 180px;
+}
+
+.city-card-foot,
+.theater-card-foot {
+  margin-top: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.checkout-card,
+.admin-panel {
+  padding: 24px;
+}
+
+.empty-state-card {
+  padding: 48px 28px;
+  text-align: center;
+  max-width: 620px;
+  margin: 24px auto;
+}
+
+.order-summary-head {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 14px;
+}
+
+.order-summary-head > div {
+  min-width: 0;
+}
+
 /* Theater & Price-Wise Seat Booking Page */
 .theater-selectors-grid {
   margin-top: 20px;
@@ -1405,11 +1462,19 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
 .summary-line {
   display: flex;
   justify-content: space-between;
-  gap: 12px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 6px 12px;
   font-size: 0.88rem;
   font-variant-numeric: tabular-nums;
   padding: 7px 0;
   color: var(--text-secondary);
+}
+
+.summary-line > :first-child {
+  min-width: 0;
+  flex: 1 1 180px;
+  overflow-wrap: break-word;
 }
 
 .summary-total {
@@ -1747,7 +1812,7 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   overflow-y: auto;
   background: var(--bg-card);
   border: 1px solid var(--border-strong);
-  padding: 26px;
+  padding: 26px 52px 26px 26px;
   box-shadow: var(--shadow-gold);
   position: relative;
 }
@@ -1943,10 +2008,13 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
 @media (max-width: 780px) {
   .hero-section {
     min-height: auto;
-    padding: 40px 0 54px;
+    padding: 36px 0 48px;
+  }
+  .page-hero-banner {
+    padding: 32px 0 26px;
   }
   .page-section {
-    padding: 44px 0;
+    padding: 40px 0;
   }
   .quick-book-bar {
     grid-template-columns: 1fr;
@@ -1969,11 +2037,45 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   .seat-scroll-hint {
     display: block;
   }
+  .stepper-list {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 10px;
+    padding-bottom: 2px;
+  }
+  .stepper-list::-webkit-scrollbar {
+    display: none;
+  }
+  .step-item {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .step-divider {
+    width: 16px;
+    flex-shrink: 0;
+  }
   .e-ticket-meta-grid {
     grid-template-columns: 1fr 1fr;
   }
   .footer-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .mm-header-book-btn {
+    display: none;
+  }
+  .mm-mobile-book-cta {
+    display: inline-flex;
+    margin-top: 6px;
+    width: 100%;
+  }
+  .mm-brand-sub {
+    display: none;
   }
 }
 
@@ -1991,9 +2093,16 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
 }
 
 @media (max-width: 600px) {
+  .page-hero-banner {
+    padding: 26px 0 22px;
+  }
+  .page-section {
+    padding: 32px 0;
+  }
   .spotlight-card {
     grid-template-columns: 1fr;
     gap: 14px;
+    padding: 16px;
   }
   .spotlight-poster-wrap {
     max-height: 300px;
@@ -2002,6 +2111,26 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   .theater-selectors-grid,
   .admin-tier-row {
     grid-template-columns: 1fr;
+  }
+  .tab-pills {
+    gap: 6px;
+  }
+  .tab-pill {
+    flex: 1 1 calc(50% - 6px);
+    padding: 9px 10px;
+    font-size: 0.72rem;
+    white-space: normal;
+    text-align: center;
+  }
+  .tier-card,
+  .city-card,
+  .summary-drawer,
+  .checkout-card,
+  .admin-panel {
+    padding: 16px;
+  }
+  .empty-state-card {
+    padding: 28px 18px;
   }
   .mm-movie-modal-grid {
     grid-template-columns: 1fr;
@@ -2012,11 +2141,13 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
     margin: 0 auto;
   }
   .mm-modal {
-    padding: 20px 16px;
+    padding: 48px 16px 20px;
+    max-height: 92vh;
   }
   .location-search-bar {
     flex-direction: column;
     align-items: stretch;
+    padding: 16px;
   }
   .location-continue-btn {
     width: 100%;
@@ -2029,12 +2160,21 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   .promo-input-row .btn {
     flex: 1 1 120px;
   }
-  .step-divider {
-    display: none;
+  .promo-chip-btn {
+    width: 100%;
+    justify-content: space-between;
   }
-  .stepper-list {
-    justify-content: flex-start;
-    gap: 10px 16px;
+  .seat-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 0.64rem;
+  }
+  .seat-btn.vip-seat {
+    width: 38px;
+    height: 32px;
+  }
+  .seat-row {
+    gap: 4px;
   }
   .card-fields-grid {
     grid-template-columns: 1fr 1fr;
@@ -2051,6 +2191,10 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
     min-width: 0;
     width: 100%;
   }
+  .mm-footer {
+    margin-top: 44px;
+    padding: 34px 0 22px;
+  }
   .footer-bottom {
     flex-direction: column;
     align-items: flex-start;
@@ -2061,21 +2205,26 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
   .container {
     width: min(1280px, 100% - 24px);
   }
-  .mm-header-book-btn {
-    display: none;
+  .admin-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
   }
-  .mm-mobile-book-cta {
-    display: inline-flex;
-    margin-top: 6px;
-    width: 100%;
+  .kpi-card {
+    padding: 14px;
   }
-  .mm-brand-sub {
-    display: none;
+  .kpi-value {
+    font-size: 1.45rem;
+  }
+  .e-ticket-poster img {
+    max-height: 220px;
+    min-height: 170px;
   }
   .e-ticket-body {
     padding: 18px 16px;
   }
-  .e-ticket-actions .btn {
+  .e-ticket-actions .btn,
+  .city-card-foot .btn,
+  .theater-card-foot .btn {
     width: 100%;
   }
   .admin-gate {
@@ -2102,6 +2251,7 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
     font-size: 1.05rem;
   }
   .mm-city-pill {
+    max-width: 128px;
     padding: 6px 8px;
     font-size: 0.72rem;
     gap: 4px;
@@ -2117,10 +2267,20 @@ input[type="date"].form-input::-webkit-calendar-picker-indicator {
     grid-template-columns: 1fr;
   }
   .hero-stats {
-    gap: 18px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .tier-legend-bar {
+    grid-template-columns: 1fr;
+  }
+  .order-summary-head {
+    flex-direction: column;
+    align-items: flex-start;
   }
   .e-ticket-meta-grid,
-  .payment-tabs {
+  .payment-tabs,
+  .admin-kpis {
     grid-template-columns: 1fr;
   }
 }

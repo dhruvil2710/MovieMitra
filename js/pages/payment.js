@@ -9,7 +9,7 @@
 
     if (!draft || !draft.seats || draft.seats.length === 0) {
       container.innerHTML = `
-        <div class="luxury-card" style="padding:48px; text-align:center; max-width:620px; margin:30px auto;">
+        <div class="luxury-card empty-state-card">
           <span class="eyebrow">No Active Seat Selection</span>
           <h2 class="section-title" style="margin:10px 0;">Select Your Seats First</h2>
           <p style="color:var(--text-secondary); margin-bottom:22px;">
@@ -53,7 +53,7 @@
     container.innerHTML = `
       <div class="checkout-grid">
         <div style="display:grid; gap:22px;">
-          <section class="luxury-card" style="padding:24px;">
+          <section class="luxury-card checkout-card">
             <span class="eyebrow">Step 1 • Guest Details</span>
             <h2 style="font-family:var(--font-display); font-size:1.35rem; margin:6px 0 16px;">Ticket Holder Information</h2>
             <div class="guest-details-grid">
@@ -72,7 +72,7 @@
             </div>
           </section>
 
-          <section class="luxury-card" style="padding:24px;">
+          <section class="luxury-card checkout-card">
             <span class="eyebrow">Step 2 • Privileges & Offers</span>
             <h2 style="font-family:var(--font-display); font-size:1.35rem; margin:6px 0 14px;">Apply Promo Code</h2>
             <div class="promo-input-row">
@@ -93,7 +93,7 @@
             </div>
           </section>
 
-          <section class="luxury-card" style="padding:24px;">
+          <section class="luxury-card checkout-card">
             <span class="eyebrow">Step 3 • Payment Method</span>
             <h2 style="font-family:var(--font-display); font-size:1.35rem; margin:6px 0 16px;">Select Payment Mode</h2>
             <div class="payment-tabs">
@@ -235,7 +235,7 @@
     });
 
     mount.innerHTML = `
-      <div style="display:flex; gap:14px; align-items:center; padding-bottom:16px; border-bottom:1px solid var(--border-subtle); margin-bottom:14px;">
+      <div class="order-summary-head">
         <img src="${MMApp.resolvePath(movie.poster)}" alt="${MMApp.escapeHTML(movie.title)}" style="width:74px; aspect-ratio:2/3; object-fit:cover; border:1px solid var(--border-strong); flex-shrink:0;">
         <div>
           <span class="badge badge-gold" style="margin-bottom:6px;">${MMApp.escapeHTML(draft.format)} • ${MMApp.escapeHTML(draft.language)}</span>

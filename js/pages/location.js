@@ -36,7 +36,7 @@
       const active = c.id === selectedId;
       return `
         <div class="city-card ${active ? 'active' : ''}" data-select-city="${c.id}">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+          <div class="city-card-head">
             <div>
               <span style="font-size:0.72rem; color:var(--gold-300); text-transform:uppercase; letter-spacing:0.14em;">Gujarat, India</span>
               <h3 style="font-family:var(--font-display); font-size:1.35rem;">${MMApp.escapeHTML(c.name)}</h3>
@@ -50,7 +50,7 @@
             ${c.zones.map(z => `<span class="chip">📍 ${MMApp.escapeHTML(z)}</span>`).join('')}
           </div>
 
-          <div style="margin-top:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div class="city-card-foot">
             <span style="font-size:0.8rem; color:${active ? 'var(--gold-200)' : 'var(--text-muted)'};">
               ${active ? '✓ Selected for bookings' : 'Click to switch city'}
             </span>
@@ -100,7 +100,7 @@
           <img src="${MMApp.resolvePath(t.image)}" alt="${MMApp.escapeHTML(t.name)}">
         </div>
         <div class="theater-info">
-          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">
+          <div class="theater-card-head">
             <div>
               <h3 style="font-family:var(--font-display); font-size:1.12rem;">${MMApp.escapeHTML(t.name)}</h3>
               <p style="font-size:0.82rem; color:var(--text-secondary); margin-top:3px;">
@@ -117,7 +117,7 @@
             ${t.amenities.map(a => `<span class="chip">${MMApp.escapeHTML(a)}</span>`).join('')}
           </div>
 
-          <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+          <div class="theater-card-foot">
             <span style="font-size:0.8rem; color:var(--gold-300);">
               ${t.screens.join(' &bull; ')}
             </span>

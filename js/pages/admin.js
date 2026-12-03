@@ -147,7 +147,7 @@
     const tiers = MMStore.getSeatTiers();
 
     mount.innerHTML = `
-      <div class="luxury-card" style="padding:24px;">
+      <div class="luxury-card admin-panel">
         <h2 style="font-family:var(--font-display); margin-bottom:6px;">Configure Price-Wise Seat Tiers</h2>
         <p style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:20px;">
           Changes saved here immediately update seat pricing on the Theater Seat Map & Home showcase.
@@ -206,7 +206,7 @@
 
     mount.innerHTML = `
       <div style="display:grid; gap:22px;">
-        <div class="luxury-card" style="padding:24px;">
+        <div class="luxury-card admin-panel">
           <h2 style="font-family:var(--font-display); margin-bottom:14px;">Add New Movie</h2>
           <form id="admin-add-movie-form" class="admin-add-movie-grid">
             <div class="form-field">
@@ -261,7 +261,7 @@
           </form>
         </div>
 
-        <div class="luxury-card admin-table-wrap" style="padding:20px;">
+        <div class="luxury-card admin-panel admin-table-wrap">
           <h3 style="font-family:var(--font-display); margin-bottom:14px;">Manage Movies (${movies.length})</h3>
           <table class="admin-table">
             <thead>
@@ -371,7 +371,7 @@
     const cities = MMStore.getCities();
 
     mount.innerHTML = `
-      <div class="luxury-card admin-table-wrap" style="padding:20px;">
+      <div class="luxury-card admin-panel admin-table-wrap">
         <h2 style="font-family:var(--font-display); margin-bottom:14px;">Theaters & Showtimes</h2>
         <table class="admin-table">
           <thead>
@@ -436,7 +436,7 @@
     const bookings = MMStore.getBookings();
 
     mount.innerHTML = `
-      <div class="luxury-card admin-table-wrap" style="padding:20px;">
+      <div class="luxury-card admin-panel admin-table-wrap">
         <h2 style="font-family:var(--font-display); margin-bottom:14px;">Customer Bookings Ledger</h2>
         <table class="admin-table">
           <thead>

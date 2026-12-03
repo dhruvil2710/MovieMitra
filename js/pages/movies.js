@@ -109,7 +109,7 @@
 
     if (!filtered.length) {
       mount.innerHTML = `
-        <div class="luxury-card" style="grid-column:1/-1; padding:44px; text-align:center;">
+        <div class="luxury-card empty-state-card" style="grid-column:1/-1; max-width:none; margin:0;">
           <h3 style="font-family:var(--font-display); margin-bottom:8px;">No Matching Films Found</h3>
           <p style="color:var(--text-secondary); margin-bottom:16px;">Try clearing a filter or switching back to All Movies.</p>
         </div>

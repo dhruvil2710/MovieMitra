@@ -184,7 +184,7 @@
             <img src="${MMApp.resolvePath(t.image)}" alt="${MMApp.escapeHTML(t.name)}">
           </div>
           <div class="theater-info">
-            <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
+            <div class="theater-card-head">
               <div>
                 <h3 style="font-family:var(--font-display); font-size:1.15rem;">${MMApp.escapeHTML(t.name)}</h3>
                 <p style="font-size:0.82rem; color:var(--text-secondary);">${MMApp.escapeHTML(t.address)} • ${MMApp.escapeHTML(t.distance)}</p>
