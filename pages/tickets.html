@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Golden E-Tickets — MovieMitra</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="tickets" data-root=".." data-step="tickets">
+  <div id="mm-header-mount"></div>
+  <div id="mm-stepper-mount"></div>
+
+  <main>
+    <section class="page-hero-banner no-print">
+      <div class="container">
+        <span class="eyebrow">Digital Boarding Passes</span>
+        <h1 class="section-title gold-text" style="margin-top:8px;">My Tickets &amp; Booking History</h1>
+        <p class="section-sub">Present your scannable QR pass at the cinema concierge or print your pass anytime.</p>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-top:34px;">
+      <div class="container">
+        <div class="tab-pills no-print">
+          <button type="button" class="tab-pill active" data-ticket-tab="Confirmed">Active Passes</button>
+          <button type="button" class="tab-pill" data-ticket-tab="Cancelled">Cancelled</button>
+          <button type="button" class="tab-pill" data-ticket-tab="All">All History</button>
+        </div>
+
+        <div class="tickets-grid" id="tickets-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="mm-footer-mount"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/pages/tickets.js"></script>
+</body>
+</html>

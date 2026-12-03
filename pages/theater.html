@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theater &amp; Price-Wise Seat Selection — MovieMitra</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="theater" data-root=".." data-step="theater">
+  <div id="mm-header-mount"></div>
+  <div id="mm-stepper-mount"></div>
+
+  <main>
+    <section class="page-hero-banner">
+      <div class="container">
+        <span class="eyebrow">Auditoriums in <span id="th-city-label">Mumbai</span></span>
+        <h1 class="section-title gold-text" id="th-selected-movie-title" style="margin-top:8px;">Select Theater &amp; Seats</h1>
+        <p class="section-sub" id="th-selected-movie-meta">Choose showtime and reserve price-wise seats from Silver to VIP Maharaja.</p>
+
+        <div class="theater-selectors-grid">
+          <div class="form-field">
+            <label class="form-label" for="th-movie-select">Movie</label>
+            <select id="th-movie-select" class="form-select"></select>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="th-format-select">Experience Format</label>
+            <select id="th-format-select" class="form-select"></select>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="th-lang-select">Audio Language</label>
+            <select id="th-lang-select" class="form-select"></select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-top:30px;">
+      <div class="container theater-layout">
+        <div>
+          <div class="date-strip" id="th-date-strip"></div>
+
+          <h2 style="font-family:var(--font-display); font-size:1.35rem; margin-bottom:14px;">1. Choose Theater &amp; Showtime</h2>
+          <div id="th-theaters-list"></div>
+
+          <div id="seat-arena-section" style="margin-top:34px;">
+            <h2 style="font-family:var(--font-display); font-size:1.35rem; margin-bottom:14px;">2. Select Price-Wise Seats</h2>
+            <div class="seat-arena">
+              <div class="tier-legend-bar" id="tier-legend-bar"></div>
+
+              <div class="cinema-screen-wrap">
+                <div class="cinema-screen"></div>
+                <div class="cinema-screen-label">All Eyes This Way • Curved Gold Screen</div>
+              </div>
+
+              <div class="seat-scroll-hint">← Swipe horizontally to view all seats →</div>
+              <div class="seat-map-scroll">
+                <div id="seat-map-grid"></div>
+              </div>
+
+              <div class="seat-status-key">
+                <div class="seat-key-item">
+                  <span class="seat-btn" style="width:20px; height:20px; pointer-events:none;"></span>
+                  <span>Available (Color = Tier)</span>
+                </div>
+                <div class="seat-key-item">
+                  <span class="seat-btn selected" style="width:20px; height:20px; pointer-events:none;"></span>
+                  <span>Your Selection</span>
+                </div>
+                <div class="seat-key-item">
+                  <span class="seat-btn occupied" style="width:20px; height:20px; pointer-events:none;"></span>
+                  <span>Booked / Occupied</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="luxury-card summary-drawer" id="booking-summary-drawer"></aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="mm-footer-mount"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/pages/theater.js"></script>
+</body>
+</html>

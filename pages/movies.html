@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movies Catalog — MovieMitra</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="movies" data-root="..">
+  <div id="mm-header-mount"></div>
+
+  <main>
+    <section class="page-hero-banner">
+      <div class="container">
+        <span class="eyebrow">Curated Cinema Lineup</span>
+        <h1 class="section-title gold-text" style="margin-top:8px;">All Movies &amp; Premieres</h1>
+        <p class="section-sub">Filter by genre, language, IMAX/4DX format, or your saved Gold Watchlist.</p>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-top:34px;">
+      <div class="container">
+        <div class="tab-pills">
+          <button type="button" class="tab-pill active" data-movie-tab="all">All Movies</button>
+          <button type="button" class="tab-pill" data-movie-tab="now_showing">Now Showing</button>
+          <button type="button" class="tab-pill" data-movie-tab="coming_soon">Coming Soon</button>
+          <button type="button" class="tab-pill" data-movie-tab="watchlist">My Watchlist ♥</button>
+        </div>
+
+        <div class="filter-bar">
+          <div class="form-field">
+            <label class="form-label" for="filter-search">Search Title, Director, Cast</label>
+            <input id="filter-search" class="form-input" type="search" placeholder="Search Pushpa 2, Kalki, Interstellar, Stree 2...">
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="filter-genre">Genre</label>
+            <select id="filter-genre" class="form-select"></select>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="filter-language">Language</label>
+            <select id="filter-language" class="form-select"></select>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="filter-format">Format</label>
+            <select id="filter-format" class="form-select"></select>
+          </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px;">
+          <span id="movies-result-count" style="font-size:0.88rem; color:var(--text-secondary);"></span>
+          <button type="button" id="filter-reset" class="btn btn-ghost btn-sm">Reset Filters</button>
+        </div>
+
+        <div class="movies-grid" id="movies-catalog-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="mm-footer-mount"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/pages/movies.js"></script>
+</body>
+</html>

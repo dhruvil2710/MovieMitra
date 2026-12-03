@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="im_bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#08080c"/>
+      <stop offset="100%" stop-color="#14110b"/>
+    </linearGradient>
+    <radialGradient id="im_scr" cx="50%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#f6e29c" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#d4af37" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#08080c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#im_bg)"/>
+  <rect width="1200" height="675" fill="url(#im_scr)"/>
+  <!-- Giant Curved IMAX Screen -->
+  <path d="M140 90 Q600 45 1060 90 L1020 350 Q600 315 180 350 Z" fill="#181510" stroke="#f3d279" stroke-width="4"/>
+  <path d="M170 115 Q600 75 1030 115 L995 325 Q600 295 205 325 Z" fill="url(#im_scr)" opacity="0.7"/>
+  <!-- Gold Acoustic Side Strips -->
+  <line x1="70" y1="120" x2="70" y2="590" stroke="#d4af37" stroke-width="4" opacity="0.55"/>
+  <line x1="1130" y1="120" x2="1130" y2="590" stroke="#d4af37" stroke-width="4" opacity="0.55"/>
+  <!-- Tiered Seating Rows -->
+  <g fill="#121218" stroke="#d4af37" stroke-opacity="0.35">
+    <rect x="210" y="420" width="780" height="36" rx="10"/>
+    <rect x="170" y="478" width="860" height="42" rx="12"/>
+    <rect x="130" y="544" width="940" height="48" rx="14"/>
+  </g>
+  <text x="600" y="232" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="10" fill="#fdf6dc" opacity="0.88">IMAX LASER • DOLBY ATMOS</text>
+</svg>

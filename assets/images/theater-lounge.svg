@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <defs>
+    <linearGradient id="lg_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090807"/>
+      <stop offset="50%" stop-color="#1b150c"/>
+      <stop offset="100%" stop-color="#060608"/>
+    </linearGradient>
+    <radialGradient id="lg_glow" cx="50%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#090807" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#lg_bg)"/>
+  <rect width="1200" height="675" fill="url(#lg_glow)"/>
+  <!-- Brass Art-Deco Arches -->
+  <path d="M180 620 L180 260 A420 260 0 0 1 1020 260 L1020 620" fill="none" stroke="#d4af37" stroke-width="5" opacity="0.6"/>
+  <path d="M270 620 L270 290 A330 200 0 0 1 930 290 L930 620" fill="none" stroke="#f6e29c" stroke-width="2.5" opacity="0.45"/>
+  <!-- Chandelier Rays -->
+  <circle cx="600" cy="170" r="62" fill="#f3d279" opacity="0.28"/>
+  <circle cx="600" cy="170" r="24" fill="#fdf6dc" opacity="0.9"/>
+  <!-- VIP Gold Velvet Loungers -->
+  <g fill="#16131a" stroke="#d4af37" stroke-width="2.5">
+    <rect x="260" y="450" width="190" height="105" rx="22"/>
+    <rect x="505" y="435" width="190" height="120" rx="22"/>
+    <rect x="750" y="450" width="190" height="105" rx="22"/>
+  </g>
+  <text x="600" y="340" text-anchor="middle" font-family="Georgia, serif" font-size="30" letter-spacing="9" fill="#f6e29c" opacity="0.9">VIP GOLD CLASS LOUNGE</text>
+</svg>

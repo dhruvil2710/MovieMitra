@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Locations &amp; Cities — MovieMitra</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="location" data-root="..">
+  <div id="mm-header-mount"></div>
+
+  <main>
+    <section class="page-hero-banner">
+      <div class="container">
+        <span class="eyebrow">🏛️ Gujarat Gold Cinemas</span>
+        <h1 class="section-title gold-text" style="margin-top:8px;">Select Your Gujarat City</h1>
+        <p class="section-sub">Ahmedabad • Surat • Vadodara • Rajkot • Gandhinagar • Bhavnagar — your city syncs across all bookings.</p>
+      </div>
+    </section>
+
+    <section class="page-section" style="padding-top:34px;">
+      <div class="container">
+        <div class="luxury-card location-search-bar">
+          <div class="form-field" style="flex:1; min-width:min(100%, 220px);">
+            <label class="form-label" for="location-search">Search Gujarat City or Area</label>
+            <input id="location-search" class="form-input" type="search" placeholder="Search Ahmedabad, Surat, Vesu, Alkapuri, Gift City...">
+          </div>
+          <a href="theater.html" class="btn btn-gold location-continue-btn">Continue to Theaters →</a>
+        </div>
+
+        <div style="margin-bottom:14px;">
+          <span class="eyebrow">6 Cities across Gujarat</span>
+        </div>
+        <div class="cities-grid" id="cities-grid"></div>
+
+        <div style="margin-top:52px;">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">Active City Auditoriums</span>
+              <h2 class="section-title" id="selected-city-heading">Featured Auditoriums</h2>
+            </div>
+            <a href="movies.html" class="btn btn-outline-gold btn-sm">Pick a Movie First</a>
+          </div>
+          <div style="display:grid; gap:18px;" id="city-venues-preview"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="mm-footer-mount"></div>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/pages/location.js"></script>
+</body>
+</html>
